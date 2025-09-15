@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fatum Club — 21+9 Challenge</title>
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Merriweather', serif; }
+    h1, h2, h3, .font-extrabold { 
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif; 
+    }
+  </style>
+  <meta name="description" content="Fatum Club: un club de renacimiento personal. 21 días para crear disciplina + 9 para demostrarla. Hermandad, reglas y acción real.">
+</head>
+<body class="bg-white text-black antialiased">
+
+  <!-- NAV -->
+  <header class="sticky top-0 bg-white/90 backdrop-blur border-b border-gray-200 z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between py-4 px-6">
+      <img src="freepik__the-style-is-candid-image-photography-with-natural__39008.png" alt="Fatum Club Logo" class="h-10 w-auto" />
+      <nav class="hidden md:flex space-x-6 font-medium">
+        <a href="#about" class="hover:text-gray-700">Sobre</a>
+        <a href="#gallery" class="hover:text-gray-700">Galería</a>
+        <a href="#contact" class="hover:text-gray-700">Contacto</a>
+      </nav>
+      <a href="#contact" class="px-4 py-2 bg-black text-white rounded-md font-semibold hover:bg-gray-900">Únete</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative bg-cover bg-center h-[90vh] flex items-center justify-center text-center" style="background-image: url('https://i.pinimg.com/736x/a3/8c/24/a38c24d6bd154692bd378bcf4d15bed5.jpg');">
+    <div class="absolute inset-0 bg-black/55"></div>
+    <div class="relative z-10 max-w-3xl mx-auto text-white px-6">
+      <h1 class="text-5xl md:text-6xl font-extrabold">Fatum Club</h1>
+      <p class="mt-5 text-lg md:text-xl italic leading-relaxed">
+        Deja atrás al yo débil que te has creído como identidad.<br/>
+        Aún estás a tiempo de cambiar tu esencia y forjar tu verdadera personalidad.<br/>
+        Crees que ya has oído esto antes, pero nunca lo has vivido de verdad.<br/>
+        Actúa como un hombre, por una vez, y únete al club.
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="#contact" class="inline-block px-6 py-3 bg-white text-black font-bold rounded-md hover:bg-gray-100">Empieza ahora</a>
+        <a href="#about" class="inline-block px-6 py-3 border border-white/80 text-white font-semibold rounded-md hover:bg-white/10">Cómo funciona</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-5xl mx-auto py-16 px-6 text-center">
+    <h2 class="text-3xl font-extrabold">21+9 Challenge</h2>
+    <p class="mt-4 text-base text-gray-700 leading-relaxed">
+      <strong>Fatum Club</strong> no es un curso ni un PDF más: es un <strong>club</strong> con reglas y rituales. Un <strong>reto de 30 días</strong> para renacer.
+      <br/>21 días para crear el hábito. 9 para demostrarlo y consolidarlo.
+      <br/><br/>
+      Cada día recibes lo justo: un desafío <em>físico</em>, un ejercicio <em>mental</em> y un acto de <em>identidad</em>. Entrega diaria por WhatsApp/email con enlace protegido.
+      <br/><br/>
+      Aquí no vienes a consumir, vienes a cambiar. Hermandad, disciplina y verdad. Si duele, funciona.
+    </p>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="bg-gray-50 py-16 px-6 border-t border-b border-gray-200">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-extrabold text-center">Galería</h2>
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.HAP4-fHGmeAdCbGAkcggEAHaE9?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Gallery 1" class="rounded-lg shadow object-contain w-full mx-auto">
+        <img src="https://i.pinimg.com/736x/0d/54/08/0d5408f74936b266c6c2c7d9ccb71cb6.jpg" alt="Gallery 2" class="rounded-lg shadow object-contain w-full mx-auto">
+        <img src="https://i.pinimg.com/736x/5b/1f/69/5b1f69e0489a10cc257157fd89d74ff2.jpg" alt="Gallery 3" class="rounded-lg shadow object-contain w-full mx-auto">
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-3xl font-extrabold text-center">Cómo funciona</h2>
+    <div class="mt-8 grid md:grid-cols-3 gap-6">
+      <div class="p-6 border border-gray-200 rounded-xl">
+        <p class="font-bold">Ritual diario</p>
+        <p class="text-gray-700 mt-1 text-sm">Mensaje por WhatsApp/email con acceso del día (enlace con contraseña). Solo lo que necesitas hoy. Nada de ruido.</p>
+      </div>
+      <div class="p-6 border border-gray-200 rounded-xl">
+        <p class="font-bold">21 + 9</p>
+        <p class="text-gray-700 mt-1 text-sm">21 días para crear disciplina mínima. 9 para demostrarte que eres capaz de sostenerla y consolidarla.</p>
+      </div>
+      <div class="p-6 border border-gray-200 rounded-xl">
+        <p class="font-bold">Hermandad</p>
+        <p class="text-gray-700 mt-1 text-sm">No caminas solo. Club con reglas, check-ins y apoyo. Acción > teoría. Disciplina, honor y responsabilidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="max-w-4xl mx-auto py-16 px-6">
+    <h2 class="text-3xl font-extrabold text-center">Contacto</h2>
+    <p class="mt-2 text-center text-gray-600">Déjanos tus datos y empieza el cambio.</p>
+
+    <!-- Formspree (pon aquí tu endpoint después de registrarte con joinfatumclub@gmail.com) -->
+    <form action="https://formspree.io/f/TU_ENDPOINT_AQUI" method="POST" class="mt-8 space-y-6 bg-gray-50 p-8 rounded-xl shadow">
+      <div>
+        <label for="name" class="block text-sm font-medium">Nombre</label>
+        <input type="text" id="name" name="name" required class="mt-1 w-full border-gray-300 rounded-md shadow-sm focus:ring-black focus:border-black" />
+      </div>
+      <div>
+        <label for="email" class="block text-sm font-medium">Email</label>
+        <input type="email" id="email" name="email" required class="mt-1 w-full border-gray-300 rounded-md shadow-sm focus:ring-black focus:border-black" />
+      </div>
+      <div>
+        <label for="phone" class="block text-sm font-medium">WhatsApp</label>
+        <input type="tel" id="phone" name="phone" required class="mt-1 w-full border-gray-300 rounded-md shadow-sm focus:ring-black focus:border-black" />
+      </div>
+      <div>
+        <label for="message" class="block text-sm font-medium">Mensaje</label>
+        <textarea id="message" name="message" rows="4" class="mt-1 w-full border-gray-300 rounded-md shadow-sm focus:ring-black focus:border-black"></textarea>
+      </div>
+      <button type="submit" class="w-full py-3 px-6 bg-black text-white font-semibold rounded-md hover:bg-gray-900">Enviar</button>
+      <p class="text-xs text-gray-500 mt-3 text-center">O escríbenos directamente a 
+        <a href="mailto:joinfatumclub@gmail.com" class="underline">joinfatumclub@gmail.com</a>
+      </p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-white py-8">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-3">
+      <p>© <span id="year"></span> Fatum Club. Todos los derechos reservados.</p>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="#about" class="hover:underline">Sobre</a>
+        <a href="#contact" class="hover:underline">Contacto</a>
+        <a href="mailto:joinfatumclub@gmail.com" class="hover:underline">joinfatumclub@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
